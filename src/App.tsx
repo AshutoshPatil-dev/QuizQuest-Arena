@@ -28,8 +28,15 @@ const CHARACTERS: PlayerCharacter[] = [
     id: 'frontend', 
     name: 'Qi Router Swift', 
     maxHp: 100, 
-    description: 'A nimble swordmaster of the Frontend Sect. Relies on speed and precision strikes.',
-    attackType: 'melee',
+    description: "He's a magician. Relies on speed and precision strikes.",
+    imagePath: '/frontend.png',
+    attackImagePaths: [
+      '/frontend_attack_1.png', 
+      '/frontend_attack_2.png', 
+      '/frontend_attack_3.png'
+    ],
+    projectileImagePath: '/frontend_projectile.png',
+    attackType: 'ranged',
     winImagePath: '/frontend_win.png',
     deathImagePath: '/frontend_death.png'
   },
@@ -560,4 +567,5 @@ export default function App() {
     </div>
   );
 }
+
 

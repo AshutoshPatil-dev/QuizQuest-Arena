@@ -1,0 +1,17 @@
+# Ensure line endings are consistent
+* text=auto
+
+# Explicitly mark binary files to prevent Git from corrupting them with line ending conversions
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.mov binary
+*.mp4 binary
+*.mp3 binary
+*.wav binary
+
+# Mark SVGs as text for better diffing
+*.svg text

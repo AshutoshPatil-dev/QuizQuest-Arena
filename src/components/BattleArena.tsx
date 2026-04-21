@@ -393,4 +393,3 @@ export const BattleArena: React.FC<BattleArenaProps> = ({
     </div>
   );
 };
-
