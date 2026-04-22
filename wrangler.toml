@@ -1,0 +1,6 @@
+#:schema https://developers.cloudflare.com/workers/wrangler/configuration-schema/
+name = "quiz-quest-arena"
+pages_build_output_dir = "dist"
+
+[build]
+command = "npm run build"

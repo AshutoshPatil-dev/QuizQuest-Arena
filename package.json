@@ -1,5 +1,6 @@
 {
-  "name": "react-example",
+  "name": "quiz-quest-arena",
+  "description": "A 2D Quiz-based RPG battle game where players answer questions to defeat enemies.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
