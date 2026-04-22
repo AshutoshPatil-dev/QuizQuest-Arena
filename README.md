@@ -120,7 +120,7 @@ npm run dev
 This project is configured for **Cloudflare Pages**.
 
 ### Deployment Settings:
-- **Build Command:** `npm run build`
+- **Build Command:** `npm run build` (Configure this in the Cloudflare Dashboard)
 - **Build Output Directory:** `dist`
 - **Environment Variables:** None required for core functionality.
 - **SPA Routing:** Handled via `public/_redirects`.
